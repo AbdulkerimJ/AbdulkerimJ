@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi, I'm Abdulkerim Jemal 👋
 
-<!--
-**AbdulkerimJ/AbdulkerimJ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Engineer & Full-Stack Developer
 
-Here are some ideas to get you started:
+I'm a Software Engineering graduate from Ethiopia who enjoys solving problems and building practical software systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently focused on growing in:
+- Backend Engineering
+- System Design
+- Cloud & Deployment
+- AI Integration
+
+### Tech Stack
+
+**Frontend**
+JavaScript · React · Tailwind CSS · React Router · Axios
+
+**Backend**
+Node.js · Express.js · REST APIs · JWT · Zod
+
+**Database**
+MongoDB · Mongoose · PostgreSQL
+
+**Tools & Deployment**
+Git · Vercel · Render
+
+### Featured Projects
+
+**Rihala** — Furniture Workshop Management System  
+Full-stack internal business system built with React, Node.js, Express, and MongoDB.
+
+**Digital Academic Records & Verification System**  
+Final-year team project for managing and verifying digital academic credentials.  
+My role: System Design & Backend Development.
+
+### Currently Learning
+
+Backend Engineering · System Design · Cloud & Deployment · AI Integration
+
+### Connect
+
+- 📧 [Email](mailto:abdulkerimjemal.dev@gmail.com)
+- 💻 [GitHub](https://github.com/AbdulkerimJ)
