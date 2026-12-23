@@ -1,4 +1,4 @@
-# Hi, I'm Abdulkerim Jemal 👋
+# Hi, I'm Abdulkerim Jemal
 
 ### Software Engineer & Full-Stack Developer
 
