@@ -53,8 +53,7 @@ ul { list-style: none; }
 .section { display: grid; grid-template-columns: 13rem minmax(0, 1fr); gap: 2rem; padding: 4rem 0; border-top: 1px solid var(--line); }
 .prose { max-width: 40rem; }
 .prose p + p { margin-top: 1rem; }
-.note { color: var(--muted); margin-bottom: 1rem; }
-.skills > div { display: grid; grid-template-columns: 11rem 1fr; gap: 1rem; padding: 0.85rem 0; border-bottom: 1px solid var(--line); }
+.skills > div { display: grid; grid-template-columns: 12rem 1fr; gap: 1rem; padding: 0.85rem 0; border-bottom: 1px solid var(--line); }
 dt { font-weight: 600; }
 .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1rem; }
 .project { display: flex; flex-direction: column; gap: 0.75rem; padding: 1.25rem; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; transition: border-color 0.2s; }
