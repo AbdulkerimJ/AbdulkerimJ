@@ -1,136 +1,83 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Abdulkerim Jemal | Aspiring Data Analyst</title>
-  <meta name="description" content="Portfolio of Abdulkerim Jemal, an aspiring data analyst in Addis Ababa: projects, skills, education and contact details.">
-  <meta property="og:title" content="Abdulkerim Jemal | Aspiring Data Analyst">
-  <meta property="og:description" content="Data analysis projects, skills and contact details.">
-  <meta property="og:type" content="website">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path fill='%232f6b4f' d='M1 9h3v6H1zm5-4h3v10H6zm5-4h3v14h-3z'/></svg>">
-  <link rel="stylesheet" href="css/styles.css">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Abdulkerim Jemal — aspiring data analyst focused on SQL, Excel, data exploration, and clear reporting.">
+  <meta name="theme-color" content="#fbfcfa"><title>Abdulkerim Jemal — Data Analyst Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"><script src="script.js" defer></script>
 </head>
-<body id="top">
+<body>
   <a class="skip-link" href="#main">Skip to content</a>
-
-  <header class="site-header">
-    <nav class="container nav" aria-label="Main">
-      <a class="brand" href="#top">Abdulkerim Jemal</a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
-      <ul class="nav-links" id="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <main id="main" class="container">
-    <section class="hero" aria-labelledby="hero-title">
-      <div>
-        <h1 id="hero-title">Abdulkerim Jemal</h1>
-        <p class="role">Aspiring Data Analyst</p>
-        <p>Software engineering graduate moving into data analysis. I enjoy solving problems and want to use data to find patterns and meaningful insights.</p>
-        <div class="actions">
-          <a class="button primary" href="#projects">View projects</a>
-          <a class="button" href="https://docs.google.com/document/d/YOUR_DOCUMENT_ID/view" target="_blank" rel="noopener noreferrer">Open resume</a>
-        </div>
+  <header class="site-header"><nav class="nav container" aria-label="Main navigation">
+    <a class="brand" href="#home" aria-label="Abdulkerim Jemal, home">AJ<span>.</span></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation"><span></span><span></span></button>
+    <div class="nav-links" id="primary-navigation"><a href="#about">About</a><a href="#toolkit">Toolkit</a><a href="#projects">Projects</a><a href="#background">Background</a><a class="nav-cta" href="#contact">Let's connect <span>↗</span></a></div>
+  </nav></header>
+  <main id="main">
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><i></i> ASPIRING DATA ANALYST <span>ADDIS ABABA, ETHIOPIA</span></p>
+        <h1>Making data<br>clearer<span class="period">.</span><br><em>One question at a time.</em></h1>
+        <p class="hero-description">I'm Abdulkerim, a Software Engineering graduate building practical data analysis skills through SQL, Excel, and Python. I enjoy bringing structure to information and making findings easier to understand.</p>
+        <div class="hero-actions"><a class="button primary" href="#projects">Explore projects <b>↗</b></a><a class="button quiet resume-link" href="#resume-note" data-resume-link aria-disabled="true">Resume <small>link pending</small></a></div>
+        <div class="hero-bottomline"><span><i></i> Open to learning and opportunities</span><b>/</b><span>Software Engineering graduate</span></div>
       </div>
-      <table class="facts">
-        <caption>At a glance</caption>
-        <tbody>
-          <tr><th scope="row">Location</th><td>Addis Ababa, Ethiopia</td></tr>
-          <tr><th scope="row">Availability</th><td>Open to entry-level roles and internships</td></tr>
-          <tr><th scope="row">Learning focus</th><td>SQL, Excel and Python</td></tr>
-        </tbody>
-      </table>
+      <aside class="hero-panel" aria-label="My approach to data analysis">
+        <div class="panel-top"><span>MY APPROACH</span><span>01 — 04</span></div>
+        <div class="panel-heading"><p>From raw information</p><h2>to useful insight.</h2></div>
+        <div class="process-list">
+          <div class="process-step"><span class="num">01</span><span class="process-icon"><svg viewBox="0 0 24 24"><path d="M4 5.5h16M4 12h16M4 18.5h10"/><circle cx="17.5" cy="18.5" r="2.5"/></svg></span><span><strong>Collect</strong><small>Understand the source</small></span><b>↗</b></div>
+          <div class="process-step"><span class="num">02</span><span class="process-icon"><svg viewBox="0 0 24 24"><path d="M4 5h16M7 5v6l-3 7h16l-3-7V5M8 14h8"/></svg></span><span><strong>Clean</strong><small>Improve data quality</small></span><b>↗</b></div>
+          <div class="process-step"><span class="num">03</span><span class="process-icon"><svg viewBox="0 0 24 24"><path d="M4 19V5M4 19h16M7 15l4-4 3 2 5-7"/></svg></span><span><strong>Explore</strong><small>Look for patterns</small></span><b>↗</b></div>
+          <div class="process-step"><span class="num">04</span><span class="process-icon"><svg viewBox="0 0 24 24"><path d="M5 19V5h14v14zM8 15l3-3 2 2 3-4"/></svg></span><span><strong>Communicate</strong><small>Make findings clear</small></span><b>↗</b></div>
+        </div><div class="panel-foot"><span>CURIOUS BY NATURE</span><b>✳</b></div>
+      </aside><div class="hero-index">PORTFOLIO / 2026</div>
     </section>
 
-    <section class="section" id="about" aria-labelledby="about-title">
-      <h2 id="about-title">About me</h2>
-      <div class="prose">
-        <p>I studied software engineering and am now building my path into data analysis. I am drawn to the problem-solving in it: asking a clear question, then working through data to find patterns and meaningful insights.</p>
-        <p>I am interested in SQL, Excel and Python, and I am continuing to learn through practical projects.</p>
-        <p>My goal is to develop my analytical and technical skills and grow into a capable data analyst.</p>
+    <section class="section about-section" id="about"><div class="container section-grid">
+      <div class="section-intro"><p class="eyebrow"><i></i> 01 / ABOUT</p><h2>Thoughtful work.<br><em>Useful answers.</em></h2></div>
+      <div class="section-content about-content"><p class="lead">I’m interested in the space between a question and the evidence that helps answer it.</p>
+        <p>My background in Software Engineering gives me a technical foundation for working with structured information and solving problems systematically. I’m now developing that foundation through practical data analysis: preparing datasets, exploring patterns, and presenting information in a clear, useful way.</p>
+        <p>I value accuracy, curiosity, and clear communication. My aim is to keep learning while building a portfolio of practical work that demonstrates how I think and approach data.</p>
+        <div class="about-facts"><div><small>BASED IN</small><strong>Addis Ababa, Ethiopia</strong></div><div><small>EDUCATION</small><strong>BSc Software Engineering</strong></div><div><small>CURRENT FOCUS</small><strong>SQL · Excel · Python basics</strong></div></div>
       </div>
-    </section>
+    </div></section>
 
-    <section class="section" id="skills" aria-labelledby="skills-title">
-      <h2 id="skills-title">Skills &amp; tools</h2>
-      <div>
-        <dl class="skills">
-          <div><dt>Data analysis</dt><dd>Data cleaning, exploratory data analysis, data interpretation, reporting</dd></div>
-          <div><dt>Databases</dt><dd>SQL, PostgreSQL</dd></div>
-          <div><dt>Programming</dt><dd>Python (Basic)</dd></div>
-          <div><dt>Productivity and spreadsheet tools</dt><dd>Microsoft Excel, data entry, data organization</dd></div>
-          <div><dt>Other skills</dt><dd>Problem-solving, attention to detail, documentation</dd></div>
-        </dl>
+    <section class="section toolkit-section" id="toolkit"><div class="container">
+      <div class="section-top"><div><p class="eyebrow"><i></i> 02 / TOOLKIT</p><h2>Tools for asking<br><em>better questions.</em></h2></div><p class="section-aside">A growing toolkit built around careful analysis, structured data, and clear communication.</p></div>
+      <div class="toolkit-grid">
+        <article class="tool-card"><div class="tool-head"><span>01</span><b>⌕</b></div><h3>Data analysis</h3><p>Approaches for understanding, checking, and interpreting information.</p><div class="skill-list"><span>Data cleaning</span><span>Exploratory analysis</span><span>Data interpretation</span><span>Reporting</span></div></article>
+        <article class="tool-card"><div class="tool-head"><span>02</span><b>⌘</b></div><h3>Databases</h3><p>Working with relational data and using queries to retrieve information.</p><div class="skill-list"><span>SQL</span><span>PostgreSQL</span></div></article>
+        <article class="tool-card"><div class="tool-head"><span>03</span><b>{ }</b></div><h3>Programming</h3><p>Building a programming foundation for repeatable data tasks.</p><div class="skill-list"><span>Python <em>Basic</em></span></div></article>
+        <article class="tool-card"><div class="tool-head"><span>04</span><b>▤</b></div><h3>Tools &amp; practices</h3><p>Organizing information and communicating work with care.</p><div class="skill-list"><span>Microsoft Excel</span><span>Data entry</span><span>Data organization</span><span>Documentation</span></div></article>
+      </div><p class="toolkit-note">↗ This list reflects my current toolkit. I’ll update it as I gain more hands-on experience.</p>
+    </div></section>
+
+    <section class="section projects-section" id="projects"><div class="container">
+      <div class="section-top projects-heading"><div><p class="eyebrow"><i></i> 03 / SELECTED WORK</p><h2>Projects with a<br><em>purpose.</em></h2></div><a class="all-projects" href="https://github.com/AbdulkerimJ" target="_blank" rel="noopener noreferrer">Explore GitHub ↗</a></div>
+      <div class="projects-list">
+        <article class="project-card"><div class="project-visual sales" aria-hidden="true"><div class="visual-label">SALES / OVERVIEW</div><div class="sales-chart"><i style="height:32%"></i><i style="height:49%"></i><i style="height:43%"></i><i style="height:68%"></i><i style="height:58%"></i><i style="height:82%"></i><i style="height:73%"></i><i style="height:94%"></i></div><div class="axis"><span>JAN</span><span>APR</span><span>JUL</span><span>OCT</span></div></div>
+          <div class="project-details"><div class="project-meta"><span>PROJECT 01</span><span>SQL · REPORTING</span></div><h3>Sales Dashboard</h3><p>A sales reporting project focused on organizing sales records and examining revenue patterns, product performance, and useful business indicators.</p><div class="project-tags"><span>SQL</span><span>Excel</span><span>Reporting</span></div><a href="https://github.com/AbdulkerimJ/sales-dashboard" target="_blank" rel="noopener noreferrer">View repository <b>↗</b></a></div></article>
+        <article class="project-card"><div class="project-visual churn" aria-hidden="true"><div class="visual-label">CUSTOMER / RETENTION</div><div class="retention-stat"><strong>01</strong><span>Understand<br>customer patterns</span></div><div class="retention-bars"><i></i><i></i><i></i><i></i><i></i></div><div class="visual-caption">SEGMENT · BEHAVIOR · RETENTION</div></div>
+          <div class="project-details"><div class="project-meta"><span>PROJECT 02</span><span>DATA EXPLORATION</span></div><h3>Customer Churn Analysis</h3><p>An exploration of customer retention data, with a focus on understanding churn patterns and factors that may be associated with customer behavior.</p><div class="project-tags"><span>SQL</span><span>Data analysis</span><span>Visualization</span></div><a href="https://github.com/AbdulkerimJ/churn-analysis" target="_blank" rel="noopener noreferrer">View repository <b>↗</b></a></div></article>
+        <article class="project-card"><div class="project-visual inventory" aria-hidden="true"><div class="visual-label">INVENTORY / SNAPSHOT</div><div class="inventory-table"><div><span>ITEM A</span><b>In stock</b><i></i></div><div><span>ITEM B</span><b>Low stock</b><i class="low"></i></div><div><span>ITEM C</span><b>In stock</b><i class="mid"></i></div><div><span>ITEM D</span><b>Review</b><i class="review"></i></div></div></div>
+          <div class="project-details"><div class="project-meta"><span>PROJECT 03</span><span>DATA ORGANIZATION</span></div><h3>Inventory Reporting</h3><p>A reporting-focused project designed to organize stock information, monitor inventory levels, and make items that need attention easier to identify.</p><div class="project-tags"><span>Excel</span><span>SQL</span><span>Reporting</span></div><a href="https://github.com/AbdulkerimJ/inventory-reporting" target="_blank" rel="noopener noreferrer">View repository <b>↗</b></a></div></article>
+      </div><p class="projects-footnote">Project descriptions summarize each repository's intended focus. Update them to match the actual work and findings in each repository.</p>
+    </div></section>
+
+    <section class="section background-section" id="background"><div class="container section-grid">
+      <div class="section-intro"><p class="eyebrow"><i></i> 04 / BACKGROUND</p><h2>A technical<br><em>foundation.</em></h2></div>
+      <div class="section-content"><article class="education-entry"><div class="entry-date">GRADUATED · JUNE 2026</div><div><small>EDUCATION</small><h3>Bachelor of Science in Software Engineering</h3><p>Arba Minch University</p><p class="entry-detail">Arba Minch Institute of Technology (AMIT)</p></div><b>↗</b></article>
+        <div class="background-note"><span>✳</span><div><h3>Learning through practice</h3><p>I’m continuing to build my analytical skills through focused study and hands-on projects. This portfolio will grow as I complete and document more work.</p></div></div>
       </div>
-    </section>
+    </div></section>
 
-    <section class="section" id="projects" aria-labelledby="projects-title">
-      <h2 id="projects-title">Projects</h2>
-      <!-- Edit project text below. Change the badge once a project is finished. -->
-      <div class="projects">
-        <article class="project">
-          <p class="badge">Work in progress</p>
-          <h3>Sales Dashboard</h3>
-          <p>Goal: organize sales data and summarize trends by product, region and month.</p>
-          <p class="tech">Planned tools: Excel, SQL</p>
-          <p class="links"><a href="https://github.com/AbdulkerimJ/sales-dashboard" target="_blank" rel="noopener noreferrer">GitHub repository</a></p>
-        </article>
-        <article class="project">
-          <p class="badge">Work in progress</p>
-          <h3>Customer Churn Analysis</h3>
-          <p>Goal: explore customer data for patterns linked to customers leaving.</p>
-          <p class="tech">Planned tools: Python, SQL</p>
-          <p class="links"><a href="https://github.com/AbdulkerimJ/churn-analysis" target="_blank" rel="noopener noreferrer">GitHub repository</a></p>
-        </article>
-        <article class="project">
-          <p class="badge">Work in progress</p>
-          <h3>Inventory Reporting</h3>
-          <p>Goal: organize stock records and report which items are running low.</p>
-          <p class="tech">Planned tools: SQL, PostgreSQL</p>
-          <p class="links"><a href="https://github.com/AbdulkerimJ/inventory-reporting" target="_blank" rel="noopener noreferrer">GitHub repository</a></p>
-        </article>
-      </div>
-    </section>
-
-    <section class="section" id="experience" aria-labelledby="experience-title">
-      <h2 id="experience-title">Experience &amp; education</h2>
-      <div class="timeline">
-        <h3>Education</h3>
-        <p><strong>Bachelor of Science in Software Engineering</strong><br>Arba Minch University, Arba Minch Institute of Technology (AMIT)<br>Graduated June 2026<br>A technical foundation for data analysis: databases, programming and structured problem-solving.</p>
-        <!-- Fill in each bracketed line, or delete it with its heading -->
-        <h3>Work experience</h3>
-        <p>[Add work experience: role, organization, dates and duties]</p>
-        <h3>Certifications</h3>
-        <p>[Add certification: name, issuer and year]</p>
-        <h3>Relevant courses and training</h3>
-        <p>[Add course or training: name, provider and year]</p>
-      </div>
-    </section>
-
-    <section class="section" id="contact" aria-labelledby="contact-title">
-      <h2 id="contact-title">Contact</h2>
-      <ul class="contact">
-        <li><span>Email</span><a href="mailto:abdulkerimjemal.dev@gmail.com">abdulkerimjemal.dev@gmail.com</a></li>
-        <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/abdulkerimj" target="_blank" rel="noopener noreferrer">LinkedIn profile</a></li>
-        <li><span>GitHub</span><a href="https://github.com/AbdulkerimJ" target="_blank" rel="noopener noreferrer">GitHub profile</a></li>
-        <li><span>Resume</span><a href="https://docs.google.com/document/d/YOUR_DOCUMENT_ID/view" target="_blank" rel="noopener noreferrer">Resume on Google Docs</a></li>
-      </ul>
-    </section>
+    <section class="contact-section" id="contact"><div class="container contact-inner"><p class="eyebrow"><i></i> 05 / CONTACT</p><h2>Let's make<br><em>something clear.</em></h2><p class="contact-copy">Have a question, a project idea, or an opportunity to discuss? I’d be glad to connect.</p><a class="button light" href="mailto:abdulkerimjemal.dev@gmail.com">Get in touch <b>↗</b></a>
+      <div class="contact-links"><a href="mailto:abdulkerimjemal.dev@gmail.com">Email ↗</a><a href="https://www.linkedin.com/in/abdulkerimj" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/AbdulkerimJ" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a class="resume-link" href="#resume-note" data-resume-link aria-disabled="true">Resume ↗</a></div><p class="resume-note" id="resume-note">Resume link will be added when the Google Docs URL is available.</p>
+    </div></section>
   </main>
-
-  <footer class="site-footer">
-    <div class="container footer">
-      <p>&copy; <span id="year">2026</span> Abdulkerim Jemal</p>
-      <a href="#top">Back to top</a>
-    </div>
-  </footer>
-  <script src="js/script.js"></script>
-</body>
-</html>
+  <footer class="site-footer"><div class="container footer-inner"><a class="footer-brand" href="#home">AJ<span>.</span></a><span>Designed with clarity in mind.</span><span>© <b id="current-year">2026</b> Abdulkerim Jemal</span></div></footer>
+</body></html>
